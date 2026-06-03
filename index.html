@@ -1,0 +1,3126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maravann' Burgers — Award-winning gourmet island burgers in Flic en Flac, Mauritius. Handcrafted with tropical soul, served with island pride. Reserve your table tonight." />
+  <meta name="keywords" content="Maravann Burgers, gourmet burgers Mauritius, best burger Flic en Flac, island burger, tropical gourmet, restaurant Mauritius" />
+  <meta name="author" content="Maravann' Burgers" />
+  <meta property="og:title" content="Maravann' Burgers | Island Gourmet · Flic en Flac, Mauritius" />
+  <meta property="og:description" content="Handcrafted gourmet burgers with a tropical soul. Reserve your table at the most beloved burger restaurant in Mauritius." />
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:url" content="https://maravannburgers.mu" />
+  <meta property="og:image" content="https://maravannburgers.mu/images/maravan.jpeg" />
+  <meta property="og:locale" content="en_MU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maravann' Burgers | Island Gourmet · Flic en Flac, Mauritius" />
+  <meta name="twitter:description" content="Handcrafted gourmet burgers with a tropical soul. Reserve your table at the most beloved burger restaurant in Mauritius." />
+  <meta name="twitter:image" content="https://maravannburgers.mu/images/maravan.jpeg" />
+  <meta name="theme-color" content="#ff7b00" />
+  <link rel="canonical" href="https://maravannburgers.mu" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Maravann' Burgers",
+    "image": [
+      "https://maravannburgers.mu/images/maravan.jpeg",
+      "https://maravannburgers.mu/images/mara2.png"
+    ],
+    "@id": "https://maravannburgers.mu",
+    "url": "https://maravannburgers.mu",
+    "telephone": "+23058461041",
+    "email": "hello@maravannburgers.mu",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Flic en Flac",
+      "addressLocality": "Flic en Flac",
+      "addressRegion": "Rivière Noire",
+      "addressCountry": "MU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": "-20.2898",
+      "longitude": "57.4018"
+    },
+    "servesCuisine": "Burgers",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"
+        ],
+        "opens": "18:30",
+        "closes": "23:00"
+      }
+    ],
+    "priceRange": "Rs 165 - Rs 545",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "245"
+    },
+    "review": [
+      {
+        "@type": "Review",
+        "author": "Sophie M.",
+        "datePublished": "2025-11-07",
+        "reviewBody": "The best burger I've had in Mauritius. The Islander is phenomenal — that pineapple chutney is something else entirely.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        }
+      },
+      {
+        "@type": "Review",
+        "author": "Alexandre D.",
+        "datePublished": "2025-12-02",
+        "reviewBody": "Came for a holiday and ate here three nights in a row. The Tropical Fire is INSANE.",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="mask-icon" href="favicon.ico" color="#ff7b00" />
+  <title>Maravann' Burgers | Island Gourmet · Flic en Flac, Mauritius</title>
+
+  <!-- Fonts: Playfair Display (premium serif), Plus Jakarta Sans (refined sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <style>
+/* ============================================================
+   MARAVANN' BURGERS — PREMIUM UPGRADE v2.0
+   Design System: Luxury Dark · Amber Flame · Island Editorial
+   ============================================================ */
+
+/* ── TOKENS ── */
+:root {
+  --flame:        #ff7b00;
+  --flame-warm:   #ff9d3d;
+  --flame-deep:   #cc5e00;
+  --ember:        #ffb347;
+  --obsidian:     #0d0d0d;
+  --charcoal:     #111111;
+  --surface:      #161616;
+  --surface-2:    #1c1c1c;
+  --surface-3:    #222222;
+  --border:       rgba(255,255,255,0.07);
+  --border-warm:  rgba(255,123,0,0.22);
+  --text:         #f2f0ec;
+  --text-muted:   rgba(242,240,236,0.58);
+  --text-dim:     rgba(242,240,236,0.32);
+
+  --ff-display:   'Playfair Display', Georgia, serif;
+  --ff-heading:   'Bebas Neue', sans-serif;
+  --ff-body:      'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --nav-h:        76px;
+  --radius-sm:    6px;
+  --radius:       12px;
+  --radius-lg:    20px;
+  --radius-xl:    28px;
+
+  --ease-silk:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth:  cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-bounce:  cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --shadow-card:  0 2px 4px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.2);
+  --shadow-lift:  0 20px 60px rgba(0,0,0,0.5), 0 4px 12px rgba(0,0,0,0.3);
+  --shadow-glow:  0 8px 40px rgba(255,123,0,0.2);
+  --shadow-glow-strong: 0 12px 50px rgba(255,123,0,0.35);
+}
+
+/* ── RESET ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+body {
+  background: var(--obsidian);
+  color: var(--text);
+  font-family: var(--ff-body);
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+::selection { background: var(--flame); color: var(--obsidian); }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--obsidian); }
+::-webkit-scrollbar-thumb { background: var(--flame); border-radius: 99px; }
+
+/* ── LAYOUT UTILITIES ── */
+.container {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 72px);
+}
+
+.section { padding: clamp(80px, 11vw, 160px) 0; }
+
+/* ── TYPOGRAPHY SYSTEM ── */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--flame);
+}
+.eyebrow::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: var(--flame);
+  flex-shrink: 0;
+}
+
+.display-title {
+  font-family: var(--ff-display);
+  font-weight: 700;
+  font-size: clamp(2.8rem, 6vw, 5.4rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+.display-title em {
+  font-style: italic;
+  color: var(--flame);
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  margin-bottom: clamp(48px, 7vw, 88px);
+}
+.section-header .display-title {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+}
+
+.body-lead {
+  font-size: clamp(0.95rem, 1.6vw, 1.05rem);
+  color: var(--text-muted);
+  line-height: 1.85;
+  max-width: 560px;
+}
+
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 15px 36px;
+  border-radius: var(--radius-sm);
+  font-family: var(--ff-body);
+  font-size: 0.83rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.35s var(--ease-silk);
+  position: relative;
+  overflow: hidden;
+}
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.08);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.btn:hover::after { opacity: 1; }
+
+.btn-flame {
+  background: var(--flame);
+  color: var(--obsidian);
+  border: 1.5px solid var(--flame);
+  box-shadow: 0 4px 20px rgba(255,123,0,0.25);
+}
+.btn-flame:hover {
+  background: var(--flame-warm);
+  border-color: var(--flame-warm);
+  box-shadow: var(--shadow-glow-strong);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--text);
+  border: 1.5px solid rgba(255,255,255,0.22);
+}
+.btn-outline:hover {
+  border-color: var(--flame);
+  color: var(--flame);
+  transform: translateY(-2px);
+}
+
+.btn-ghost-flame {
+  background: rgba(255,123,0,0.1);
+  color: var(--flame);
+  border: 1.5px solid var(--border-warm);
+}
+.btn-ghost-flame:hover {
+  background: var(--flame);
+  color: var(--obsidian);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 9px 20px;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  border-radius: 4px;
+  background: var(--flame);
+  color: var(--obsidian);
+  font-weight: 700;
+  font-family: var(--ff-body);
+  transition: all 0.28s var(--ease-silk);
+  border: none;
+}
+.btn-sm:hover {
+  background: var(--flame-warm);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(255,123,0,0.3);
+}
+
+.full-w { width: 100%; justify-content: center; }
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 0.8s var(--ease-silk), transform 0.8s var(--ease-silk);
+}
+.reveal.in { opacity: 1; transform: none; }
+.reveal-fade {
+  opacity: 0;
+  transition: opacity 0.9s var(--ease-smooth);
+}
+.reveal-fade.in { opacity: 1; }
+.d-1 { transition-delay: 80ms !important; }
+.d-2 { transition-delay: 160ms !important; }
+.d-3 { transition-delay: 240ms !important; }
+.d-4 { transition-delay: 320ms !important; }
+.d-5 { transition-delay: 400ms !important; }
+.d-6 { transition-delay: 480ms !important; }
+
+/* ============================================================
+   LOADER
+   ============================================================ */
+#page-loader {
+  position: fixed;
+  inset: 0;
+  background: var(--obsidian);
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  transition: opacity 0.55s ease, visibility 0.55s;
+}
+#page-loader.hidden { opacity: 0; visibility: hidden; }
+.loader-logo {
+  font-family: var(--ff-display);
+  font-size: 2.4rem;
+  font-style: italic;
+  color: var(--flame);
+  letter-spacing: -0.01em;
+}
+.loader-bar-track {
+  width: 160px;
+  height: 1px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.loader-bar-fill {
+  height: 100%;
+  background: var(--flame);
+  border-radius: 99px;
+  animation: loaderFill 0.9s var(--ease-silk) forwards;
+}
+@keyframes loaderFill { from { width: 0% } to { width: 100% } }
+
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.navbar {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  z-index: 1000;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  transition: background 0.45s ease, box-shadow 0.45s ease, height 0.35s ease;
+}
+.navbar.scrolled {
+  background: rgba(13,13,13,0.88);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  box-shadow: 0 1px 0 var(--border), 0 4px 24px rgba(0,0,0,0.4);
+  height: 64px;
+}
+
+.nav-inner {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 72px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-shrink: 0;
+}
+.logo-emblem {
+  width: 38px; height: 38px;
+  border-radius: 8px;
+  background: var(--flame);
+  color: var(--obsidian);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--ff-display);
+  font-size: 1.35rem;
+  font-style: italic;
+  font-weight: 700;
+  flex-shrink: 0;
+  transition: transform 0.3s var(--ease-bounce), box-shadow 0.3s;
+}
+.nav-logo:hover .logo-emblem {
+  transform: rotate(-6deg) scale(1.08);
+  box-shadow: var(--shadow-glow);
+}
+.logo-name {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.logo-name .name-main {
+  font-family: var(--ff-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
+  color: var(--text);
+}
+.logo-name .name-sub {
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+/* Nav links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-link {
+  position: relative;
+  padding: 8px 14px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-radius: 6px;
+  transition: color 0.25s, background 0.25s;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 4px; left: 14px;
+  width: 0; height: 1.5px;
+  background: var(--flame);
+  border-radius: 99px;
+  transition: width 0.32s var(--ease-silk);
+}
+.nav-link:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+.nav-link:hover::after, .nav-link.active::after { width: calc(100% - 28px); }
+.nav-link.active { color: var(--text); }
+
+.nav-reserve {
+  padding: 9px 22px;
+  background: var(--flame);
+  color: var(--obsidian);
+  border-radius: var(--radius-sm);
+  font-size: 0.77rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: all 0.3s var(--ease-silk);
+  box-shadow: 0 2px 12px rgba(255,123,0,0.25);
+  margin-left: 10px;
+}
+.nav-reserve:hover {
+  background: var(--flame-warm);
+  box-shadow: var(--shadow-glow);
+  transform: translateY(-1px);
+}
+.nav-reserve::after { display: none; }
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.hamburger:hover { background: rgba(255,255,255,0.06); }
+.hamburger span {
+  display: block;
+  width: 22px; height: 1.5px;
+  background: var(--text);
+  border-radius: 2px;
+  transition: all 0.38s var(--ease-silk);
+  transform-origin: center;
+}
+.hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+.hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  height: 100svh;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.hero-media {
+  position: absolute;
+  inset: 0;
+}
+.hero-media img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  transform: scale(1.06);
+  animation: heroKen 18s var(--ease-smooth) forwards;
+  will-change: transform;
+}
+@keyframes heroKen { to { transform: scale(1); } }
+
+/* Multi-layer cinematic overlay */
+.hero-overlay {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 70% at 20% 50%, rgba(13,13,13,0.72) 0%, transparent 70%),
+    linear-gradient(to right, rgba(13,13,13,0.91) 0%, rgba(13,13,13,0.55) 50%, rgba(13,13,13,0.15) 100%),
+    linear-gradient(to top, rgba(13,13,13,0.75) 0%, transparent 40%);
+}
+
+/* Vignette */
+.hero-vignette {
+  position: absolute; inset: 0;
+  box-shadow: inset 0 0 180px rgba(0,0,0,0.45);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 0 clamp(24px, 7vw, 96px);
+  padding-top: var(--nav-h);
+  max-width: 760px;
+}
+
+.hero-eyebrow {
+  margin-bottom: 28px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: heroIn 0.9s 0.3s var(--ease-silk) forwards;
+}
+
+.hero-title {
+  font-family: var(--ff-display);
+  font-size: clamp(4rem, 10.5vw, 10rem);
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.03em;
+  color: var(--text);
+  margin-bottom: 28px;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: heroIn 1s 0.5s var(--ease-silk) forwards;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--flame);
+  display: block;
+}
+.hero-title .light-weight {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 0.78em;
+  display: block;
+  color: rgba(242,240,236,0.85);
+}
+
+.hero-sub {
+  font-size: clamp(0.95rem, 1.8vw, 1.08rem);
+  color: rgba(242,240,236,0.68);
+  line-height: 1.75;
+  max-width: 400px;
+  margin-bottom: 44px;
+  opacity: 0;
+  animation: heroIn 0.9s 0.75s var(--ease-silk) forwards;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 52px;
+  opacity: 0;
+  animation: heroIn 0.9s 0.95s var(--ease-silk) forwards;
+}
+
+.hero-social-proof {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  opacity: 0;
+  animation: heroIn 0.9s 1.15s var(--ease-silk) forwards;
+}
+.hero-stars { color: #ffd057; font-size: 0.95rem; letter-spacing: 3px; }
+.hero-rating-text { font-size: 0.83rem; color: rgba(242,240,236,0.6); }
+.hero-rating-text strong { color: var(--text); font-weight: 600; }
+.proof-divider {
+  width: 1px; height: 24px;
+  background: rgba(255,255,255,0.15);
+}
+
+@keyframes heroIn {
+  to { opacity: 1; transform: none; }
+}
+
+/* Scroll indicator */
+.hero-scroll {
+  position: absolute;
+  bottom: 42px; right: 52px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  opacity: 0;
+  animation: heroIn 0.9s 1.4s var(--ease-silk) forwards;
+}
+.hero-scroll span {
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  writing-mode: vertical-rl;
+}
+.scroll-pip {
+  width: 1px; height: 56px;
+  background: linear-gradient(to bottom, var(--flame), transparent);
+  animation: scrollPip 2.2s ease-in-out infinite;
+}
+@keyframes scrollPip {
+  0%, 100% { transform: scaleY(1); opacity: 0.8; }
+  50% { transform: scaleY(0.5); opacity: 0.3; }
+}
+
+/* ============================================================
+   MARQUEE / TICKER
+   ============================================================ */
+.marquee-wrap {
+  background: var(--flame);
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.marquee-wrap::before, .marquee-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 80px;
+  z-index: 2;
+}
+.marquee-wrap::before { left: 0; background: linear-gradient(to right, var(--flame), transparent); }
+.marquee-wrap::after  { right: 0; background: linear-gradient(to left, var(--flame), transparent); }
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  white-space: nowrap;
+  animation: marqueeScroll 32s linear infinite;
+}
+.marquee-track span {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--obsidian);
+  opacity: 0.85;
+}
+.marquee-gem { font-size: 0.5rem !important; letter-spacing: 0 !important; opacity: 0.5 !important; }
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+/* ============================================================
+   SIGNATURES / FEATURED
+   ============================================================ */
+.signatures { background: var(--charcoal); }
+
+.signatures-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+/* Signature Card */
+.sig-card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.45s var(--ease-silk), box-shadow 0.45s var(--ease-silk), border-color 0.35s;
+  cursor: pointer;
+}
+.sig-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-lift), var(--shadow-glow);
+  border-color: var(--border-warm);
+}
+
+.sig-img {
+  position: relative;
+  aspect-ratio: 3/2.4;
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.sig-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-silk);
+}
+.sig-card:hover .sig-img img { transform: scale(1.09); }
+
+/* Warm glow on hover */
+.sig-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% 80%, rgba(255,123,0,0.12), transparent);
+  opacity: 0;
+  transition: opacity 0.45s;
+}
+.sig-card:hover .sig-img::after { opacity: 1; }
+
+.sig-badge {
+  position: absolute;
+  top: 14px; left: 14px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  backdrop-filter: blur(12px);
+}
+.badge-signature { background: rgba(13,13,13,0.75); color: var(--flame); border: 1px solid rgba(255,123,0,0.35); }
+.badge-bestseller { background: var(--flame); color: var(--obsidian); }
+.badge-spicy { background: rgba(220,38,38,0.18); color: #fca5a5; border: 1px solid rgba(220,38,38,0.3); }
+.badge-big { background: rgba(139,92,246,0.18); color: #c4b5fd; border: 1px solid rgba(139,92,246,0.3); }
+
+.sig-body {
+  padding: 22px 22px 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.sig-body h3 {
+  font-family: var(--ff-display);
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 10px;
+  color: var(--text);
+  transition: color 0.25s;
+}
+.sig-card:hover .sig-body h3 { color: var(--flame-warm); }
+.sig-body p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.72;
+  flex: 1;
+}
+
+.sig-footer {
+  padding: 16px 22px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  margin-top: 18px;
+}
+.sig-price {
+  font-family: var(--ff-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--flame);
+  letter-spacing: -0.01em;
+}
+
+/* ============================================================
+   FULL MENU
+   ============================================================ */
+.menu-section { background: var(--surface); }
+
+.menu-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 52px;
+}
+.menu-tab {
+  padding: 10px 26px;
+  border-radius: 99px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  background: transparent;
+  transition: all 0.28s var(--ease-smooth);
+}
+.menu-tab:hover { color: var(--text); border-color: rgba(255,255,255,0.18); background: rgba(255,255,255,0.04); }
+.menu-tab.active {
+  background: var(--flame);
+  color: var(--obsidian);
+  border-color: var(--flame);
+  font-weight: 700;
+  box-shadow: 0 4px 18px rgba(255,123,0,0.3);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.menu-card {
+  background: var(--surface-2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s var(--ease-silk), box-shadow 0.4s var(--ease-silk), border-color 0.3s;
+}
+.menu-card.hidden { display: none; }
+.menu-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--shadow-lift);
+  border-color: var(--border-warm);
+}
+
+.menu-card-img {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  background: var(--surface-3);
+}
+.menu-card-img img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-silk);
+}
+.menu-card:hover .menu-card-img img { transform: scale(1.1); }
+
+.menu-card-body {
+  padding: 18px 18px 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.menu-card-body h4 {
+  font-family: var(--ff-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.menu-card-body p {
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  flex: 1;
+}
+
+.menu-card-foot {
+  padding: 14px 18px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.menu-price {
+  font-family: var(--ff-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--flame);
+}
+
+/* ============================================================
+   OUR STORY
+   ============================================================ */
+.story { background: var(--charcoal); position: relative; overflow: hidden; }
+
+/* Decorative background texture */
+.story::before {
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: -15%;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(255,123,0,0.06) 0%, transparent 65%);
+  pointer-events: none;
+}
+
+.story-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(48px, 8vw, 112px);
+  align-items: center;
+}
+
+.story-visual {
+  position: relative;
+}
+.story-img-main {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  position: relative;
+}
+.story-img-main img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s var(--ease-silk);
+}
+.story-img-main:hover img { transform: scale(1.04); }
+
+/* Floating accent card */
+.story-float-card {
+  position: absolute;
+  bottom: -24px; right: -24px;
+  background: var(--flame);
+  color: var(--obsidian);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  width: 180px;
+  box-shadow: var(--shadow-glow-strong);
+  z-index: 2;
+}
+.story-float-card .float-num {
+  font-family: var(--ff-display);
+  font-size: 2.8rem;
+  font-weight: 800;
+  line-height: 1;
+  display: block;
+}
+.story-float-card .float-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  display: block;
+  margin-top: 4px;
+}
+
+/* Ingredient badge */
+.story-badge {
+  position: absolute;
+  top: 24px; left: -20px;
+  background: var(--surface);
+  border: 1px solid var(--border-warm);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  backdrop-filter: blur(12px);
+}
+.story-badge-icon { font-size: 1.4rem; }
+.story-badge-text strong {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--flame);
+}
+.story-badge-text span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.story-text { display: flex; flex-direction: column; gap: 0; }
+
+.story-text .eyebrow { margin-bottom: 22px; }
+.story-text .display-title { margin-bottom: 28px; }
+
+.story-body {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+.story-body strong { color: var(--text); font-weight: 600; }
+
+.story-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 32px 0 38px;
+}
+.pillar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  transition: border-color 0.3s, transform 0.3s var(--ease-silk);
+}
+.pillar:hover { border-color: var(--border-warm); transform: translateY(-3px); }
+.pillar-icon { font-size: 1.35rem; margin-bottom: 8px; }
+.pillar h5 {
+  font-family: var(--ff-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+.pillar p { font-size: 0.76rem; color: var(--text-muted); line-height: 1.55; }
+
+/* Stats row */
+.story-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 28px;
+}
+.s-stat {
+  text-align: center;
+  padding: 22px 14px;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  transition: border-color 0.3s, transform 0.3s var(--ease-silk);
+}
+.s-stat:hover { border-color: var(--border-warm); transform: translateY(-4px); }
+.s-stat-num {
+  font-family: var(--ff-display);
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--flame);
+  line-height: 1;
+  display: block;
+}
+.s-stat-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  display: block;
+  margin-top: 6px;
+}
+
+/* ============================================================
+   GALLERY
+   ============================================================ */
+.gallery { background: var(--obsidian); }
+
+.masonry {
+  columns: 4;
+  column-gap: 14px;
+}
+
+.masonry-tile {
+  break-inside: avoid;
+  margin-bottom: 14px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+  cursor: zoom-in;
+  background: var(--surface);
+}
+.masonry-tile img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.65s var(--ease-silk);
+}
+.masonry-tile.tall img { aspect-ratio: 3/4; }
+.masonry-tile.short img { aspect-ratio: 4/3; }
+
+.masonry-overlay {
+  position: absolute; inset: 0;
+  background: rgba(13,13,13,0);
+  display: flex;
+  align-items: flex-end;
+  padding: 18px;
+  transition: background 0.45s;
+}
+.masonry-overlay-label {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.35s, transform 0.35s var(--ease-silk);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: white;
+  background: rgba(255,123,0,0.85);
+  padding: 5px 14px;
+  border-radius: 99px;
+}
+.masonry-tile:hover .masonry-overlay { background: rgba(13,13,13,0.35); }
+.masonry-tile:hover .masonry-overlay-label { opacity: 1; transform: none; }
+.masonry-tile:hover img { transform: scale(1.07); }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0;
+  z-index: 2000;
+  background: rgba(0,0,0,0.96);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.38s;
+}
+.lightbox.open { opacity: 1; pointer-events: all; }
+.lightbox-img {
+  max-width: 90vw;
+  max-height: 86vh;
+  object-fit: contain;
+  border-radius: var(--radius);
+  transition: opacity 0.2s;
+}
+.lb-btn {
+  position: absolute;
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.14);
+  color: white;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s;
+}
+.lb-btn:hover { background: var(--flame); color: var(--obsidian); }
+.lb-close { top: 24px; right: 24px; font-size: 1.1rem; }
+.lb-prev  { left: 24px; }
+.lb-next  { right: 24px; top: 50%; transform: translateY(-50%); }
+.lb-prev  { top: 50%; transform: translateY(-50%); }
+
+/* ============================================================
+   REVIEWS
+   ============================================================ */
+.reviews { background: var(--charcoal); }
+
+.reviews-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: clamp(44px, 7vw, 72px);
+}
+.reviews-score {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.score-big {
+  font-family: var(--ff-display);
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--flame);
+}
+.score-detail { display: flex; flex-direction: column; gap: 4px; }
+.score-stars { color: #ffd057; font-size: 1.1rem; letter-spacing: 3px; }
+.score-count { font-size: 0.8rem; color: var(--text-muted); }
+
+.reviews-slider-wrap { position: relative; overflow: hidden; }
+.reviews-track {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  transition: transform 0.55s var(--ease-silk);
+}
+
+.review-card {
+  min-width: 300px;
+  max-width: 380px;
+  width: 100%;
+  flex-shrink: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: border-color 0.3s, transform 0.3s var(--ease-silk);
+  overflow: hidden;
+}
+.review-card:hover { border-color: var(--border-warm); transform: translateY(-4px); }
+
+.review-stars { color: #ffd057; font-size: 0.88rem; letter-spacing: 2px; margin-bottom: 18px; }
+.review-quote {
+  font-family: var(--ff-display);
+  font-size: 2.2rem;
+  color: var(--flame);
+  line-height: 0.8;
+  margin-bottom: 4px;
+  opacity: 0.6;
+}
+.review-body {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.78;
+  margin-bottom: 24px;
+  flex: 1;
+}
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  min-width: 0;
+}
+.reviewer-avatar {
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  background: var(--flame);
+  color: var(--obsidian);
+  font-family: var(--ff-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.reviewer-info {
+  min-width: 0;
+}
+.reviewer-info strong {
+  display: block;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.reviewer-info span { font-size: 0.74rem; color: var(--text-dim); }
+
+.reviews-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 38px;
+}
+.rv-btn {
+  width: 46px; height: 46px;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s;
+}
+.rv-btn:hover { background: var(--flame); border-color: var(--flame); color: var(--obsidian); }
+.rv-dots { display: flex; gap: 8px; }
+.rv-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  cursor: pointer;
+  transition: all 0.28s var(--ease-silk);
+}
+.rv-dot.active { width: 28px; border-radius: 4px; background: var(--flame); }
+
+/* ============================================================
+   RESERVATION
+   ============================================================ */
+.reservation { position: relative; overflow: hidden; }
+
+.res-bg { position: absolute; inset: 0; }
+.res-bg img { width: 100%; height: 100%; object-fit: cover; }
+.res-bg-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(13,13,13,0.98) 0%,
+    rgba(13,13,13,0.94) 50%,
+    rgba(13,13,13,0.78) 100%
+  );
+}
+
+.res-layout {
+  position: relative; z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(44px, 8vw, 100px);
+  align-items: start;
+}
+
+.res-info-side .eyebrow { margin-bottom: 20px; }
+.res-info-side .display-title { font-size: clamp(2rem, 4.5vw, 3.6rem); margin-bottom: 18px; }
+.res-info-side .body-lead { font-size: 0.92rem; max-width: 100%; margin-bottom: 38px; }
+
+.res-details { display: flex; flex-direction: column; gap: 18px; }
+.res-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.3s;
+}
+.res-detail:hover { border-color: var(--border-warm); }
+.res-detail-icon { font-size: 1.3rem; flex-shrink: 0; margin-top: 2px; }
+.res-detail strong {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--flame);
+  margin-bottom: 3px;
+}
+.service-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.service-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255,123,0,0.10);
+  border: 1px solid rgba(255,123,0,0.16);
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.review-card {
+  min-width: calc(33.333% - 15px);
+  flex-shrink: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  transition: border-color 0.3s, transform 0.3s var(--ease-silk), box-shadow 0.35s;
+}
+.review-card:hover { border-color: var(--border-warm); box-shadow: 0 20px 45px rgba(0,0,0,0.18); transform: translateY(-4px); }
+.res-detail p { font-size: 0.88rem; color: var(--text-muted); margin: 0; line-height: 1.5; }
+
+/* Form */
+.res-form-wrap {
+  background: rgba(22,22,22,0.85);
+  backdrop-filter: blur(28px);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-xl);
+  padding: clamp(28px, 4.5vw, 52px);
+}
+.form-title {
+  font-family: var(--ff-display);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 28px;
+  color: var(--text);
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 16px;
+}
+.form-group label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: var(--ff-body);
+  font-size: 0.88rem;
+  padding: 13px 16px;
+  transition: border-color 0.25s, background 0.25s;
+  outline: none;
+  width: 100%;
+  -webkit-appearance: none;
+}
+.form-group input::placeholder,
+.form-group textarea::placeholder { color: rgba(242,240,236,0.2); }
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--flame);
+  background: rgba(255,123,0,0.04);
+}
+.form-group input.error,
+.form-group select.error { border-color: #f87171; }
+.form-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+  cursor: pointer;
+}
+.form-group select option { background: var(--surface-2); color: var(--text); }
+.form-group textarea { resize: vertical; min-height: 84px; }
+.form-error { font-size: 0.7rem; color: #f87171; min-height: 15px; }
+
+.form-success {
+  display: none;
+  margin-top: 16px;
+  background: rgba(34,197,94,0.08);
+  border: 1px solid rgba(34,197,94,0.28);
+  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  font-size: 0.86rem;
+  color: #86efac;
+  text-align: center;
+}
+.form-success.show { display: block; }
+
+/* WhatsApp CTA strip */
+.wa-strip {
+  margin-top: 22px;
+  padding: 14px 18px;
+  background: rgba(37,211,102,0.07);
+  border: 1px solid rgba(37,211,102,0.2);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  transition: border-color 0.25s;
+}
+.wa-strip:hover { border-color: rgba(37,211,102,0.4); }
+.wa-strip svg { flex-shrink: 0; }
+.wa-strip strong { color: #4ade80; }
+
+/* ============================================================
+   CONTACT
+   ============================================================ */
+.contact { background: var(--surface); }
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.8fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.contact-cards { display: flex; flex-direction: column; gap: 14px; }
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  transition: all 0.32s var(--ease-silk);
+}
+a.contact-card:hover {
+  border-color: var(--border-warm);
+  transform: translateX(5px);
+  background: var(--surface-3);
+}
+.contact-icon { font-size: 1.4rem; flex-shrink: 0; }
+.contact-card strong {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--flame);
+  margin-bottom: 3px;
+}
+.contact-card p { font-size: 0.86rem; color: var(--text-muted); }
+
+.social-row { display: flex; gap: 10px; margin-top: 4px; }
+.social-btn {
+  width: 42px; height: 42px;
+  border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.28s var(--ease-silk);
+}
+.social-btn:hover {
+  background: var(--flame);
+  border-color: var(--flame);
+  color: var(--obsidian);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255,123,0,0.3);
+}
+
+.map-wrap {
+  height: 440px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.map-wrap iframe { width: 100%; height: 100%; border: 0; }
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.footer { background: #080808; border-top: 1px solid var(--border); }
+
+.footer-main {
+  padding: clamp(56px, 8vw, 100px) 0 52px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr 1.1fr;
+  gap: 52px;
+}
+
+.footer-brand .footer-logo-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 16px;
+}
+.footer-brand .logo-emblem { width: 36px; height: 36px; font-size: 1.2rem; }
+
+.footer-brand-statement {
+  font-family: var(--ff-display);
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 18px;
+  max-width: 280px;
+}
+.footer-meta {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+.footer-meta span { color: var(--flame); font-weight: 600; }
+
+.footer-col h5 {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--flame);
+  margin-bottom: 18px;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col ul li a {
+  font-size: 0.83rem;
+  color: var(--text-dim);
+  transition: color 0.25s;
+}
+.footer-col ul li a:hover { color: var(--text); }
+.footer-col ul li { font-size: 0.83rem; color: var(--text-dim); }
+
+.footer-hours-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.81rem;
+  color: var(--text-dim);
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+.footer-hours-row:last-child { border-bottom: none; }
+.footer-hours-row span:last-child { color: var(--text-muted); font-weight: 500; }
+
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+}
+.footer-bottom-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footer-copy { font-size: 0.76rem; color: var(--text-dim); }
+.footer-legal { display: flex; gap: 20px; }
+.footer-legal a { font-size: 0.76rem; color: var(--text-dim); transition: color 0.25s; }
+.footer-legal a:hover { color: var(--flame); }
+
+/* ============================================================
+   FLOATING ELEMENTS
+   ============================================================ */
+.wa-float {
+  position: fixed;
+  bottom: 24px; right: 24px;
+  z-index: 900;
+  min-width: 210px;
+  padding: 0 18px;
+  height: 54px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #25d366, #1ebc5d);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  box-shadow: 0 14px 40px rgba(37,211,102,0.28);
+  transition: transform 0.35s var(--ease-bounce), box-shadow 0.3s, background 0.3s;
+  animation: floatBob 3.5s ease-in-out infinite;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+.wa-float:hover {
+  transform: scale(1.03) translateY(-2px);
+  box-shadow: 0 18px 46px rgba(37,211,102,0.35);
+  background: linear-gradient(135deg, #1ebc5d, #22c55e);
+  animation: none;
+}
+.wa-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.14);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.wa-icon svg {
+  width: 18px;
+  height: 18px;
+}
+.wa-text {
+  display: inline-block;
+  white-space: nowrap;
+}
+@keyframes floatBob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@media (max-width: 768px) {
+  .wa-float {
+    right: 16px;
+    left: 16px;
+    width: auto;
+    min-width: 0;
+    justify-content: center;
+  }
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 28px; right: 28px;
+  z-index: 900;
+  width: 46px; height: 46px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(14px);
+  pointer-events: none;
+  transition: all 0.38s var(--ease-silk);
+}
+.back-to-top.visible { opacity: 1; transform: none; pointer-events: all; }
+.back-to-top:hover { background: var(--flame); border-color: var(--flame); color: var(--obsidian); }
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media (max-width: 1200px) {
+  .signatures-grid { grid-template-columns: repeat(2, 1fr); }
+  .masonry { columns: 3; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .story-stats { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 960px) {
+  .story-layout { grid-template-columns: 1fr; gap: 56px; }
+  .story-visual { max-width: 480px; margin: 0 auto; }
+  .story-badge { left: 0; top: 16px; }
+  .res-layout { grid-template-columns: 1fr; gap: 48px; }
+  .contact-layout { grid-template-columns: 1fr; }
+  .map-wrap { height: 320px; }
+  .review-card { min-width: calc(50% - 11px); }
+}
+
+@media (max-width: 768px) {
+  :root { --nav-h: 64px; }
+
+  .nav-links {
+    position: fixed;
+    top: var(--nav-h); left: 0;
+    width: 100%;
+    background: rgba(13,13,13,0.97);
+    backdrop-filter: blur(24px);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.48s var(--ease-silk), padding 0.3s;
+    border-bottom: 1px solid transparent;
+  }
+  .nav-links.open {
+    max-height: 420px;
+    padding: 12px 0 20px;
+    border-bottom-color: var(--border);
+  }
+  .nav-links li { width: 100%; }
+  .nav-link { display: block; padding: 13px 28px; text-align: left; }
+  .nav-link::after { display: none; }
+  .nav-reserve { margin: 8px 20px 0; border-radius: 4px; text-align: center; display: block; }
+  .hamburger { display: flex; }
+
+  .hero-title { font-size: clamp(3.4rem, 16vw, 6rem); }
+  .hero-scroll { display: none; }
+
+  .masonry { columns: 2; }
+  .form-row { grid-template-columns: 1fr; }
+  .story-pillars { grid-template-columns: 1fr; }
+  .story-float-card { right: -12px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: span 2; }
+}
+
+@media (max-width: 520px) {
+  .signatures-grid { grid-template-columns: 1fr; }
+  .hero-title { font-size: clamp(3rem, 18vw, 5rem); }
+  .review-card { min-width: calc(90% - 11px); }
+  .footer-grid { grid-template-columns: 1fr; }
+  .footer-brand { grid-column: span 1; }
+  .story-stats { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .hero-actions { gap: 10px; }
+  .hero-actions .btn { padding: 13px 24px; }
+  .wa-float {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+    min-width: auto;
+    padding: 0 16px;
+    height: 50px;
+    justify-content: center;
+    font-size: 0.82rem;
+    gap: 10px;
+  }
+  .wa-text {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: calc(100% - 54px);
+  }
+  .masonry { columns: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.1ms !important; }
+}
+
+  </style>
+</head>
+<body>
+
+<!-- ===== PAGE LOADER ===== -->
+<div id="page-loader">
+  <div class="loader-logo">Maravann'Burgers</div>
+  <div class="loader-bar-track">
+    <div class="loader-bar-fill"></div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Maravann Burgers home">
+      <div class="logo-emblem" aria-hidden="true">M</div>
+      <div class="logo-name">
+        <span class="name-main">Maravann' Burgers</span>
+        <span class="name-sub">Island Gourmet · Mauritius</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks" role="menubar">
+      <li role="none"><a href="#home"        class="nav-link active" role="menuitem">Home</a></li>
+      <li role="none"><a href="#signatures"  class="nav-link" role="menuitem">Menu</a></li>
+      <li role="none"><a href="#story"       class="nav-link" role="menuitem">Our Story</a></li>
+      <li role="none"><a href="#gallery"     class="nav-link" role="menuitem">Gallery</a></li>
+      <li role="none"><a href="#reviews"     class="nav-link" role="menuitem">Reviews</a></li>
+      <li role="none"><a href="#reservation" class="nav-reserve" role="menuitem">Reserve a Table</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home" aria-label="Welcome to Maravann Burgers">
+  <div class="hero-media">
+    <img
+      src="images/mara2.png"
+      alt="Maravann gourmet signature burger with tropical ingredients"
+      id="heroImg"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-vignette" aria-hidden="true"></div>
+  </div>
+
+  <div class="hero-content container">
+    <div class="hero-eyebrow eyebrow">Flic en Flac · Mauritius</div>
+    <h1 class="hero-title">
+      Island<br/>
+      <em>Gourmet</em>
+      <span class="light-weight">Burgers</span>
+    </h1>
+    <p class="hero-sub">Handcrafted with tropical soul. Each burger is a love letter to the island — premium ingredients, Mauritian spice, and obsessive craft.</p>
+    <div class="hero-actions">
+      <a href="#reservation" class="btn btn-flame">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Reserve a Table
+      </a>
+      <a href="#signatures" class="btn btn-outline">
+        View Menu
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="hero-social-proof">
+      <div class="hero-stars" aria-label="4.6 stars">★★★★★</div>
+      <div class="hero-rating-text"><strong>4.6</strong> · 245+ Google Reviews</div>
+      <div class="proof-divider" aria-hidden="true"></div>
+      <div class="hero-rating-text">Open nightly <strong>18:30</strong></div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-pip"></div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Island Gourmet Burgers</span><span class="marquee-gem">✦</span>
+    <span>Flic en Flac, Mauritius</span><span class="marquee-gem">✦</span>
+    <span>Freshly Made Daily</span><span class="marquee-gem">✦</span>
+    <span>Tropical Flavours</span><span class="marquee-gem">✦</span>
+    <span>4.6 ★ Google Rating</span><span class="marquee-gem">✦</span>
+    <span>Handcrafted Perfection</span><span class="marquee-gem">✦</span>
+    <span>Local Ingredients</span><span class="marquee-gem">✦</span>
+    <span>Open 18:30 – 23:00</span><span class="marquee-gem">✦</span>
+    <!-- Duplicate for seamless loop -->
+    <span>Island Gourmet Burgers</span><span class="marquee-gem">✦</span>
+    <span>Flic en Flac, Mauritius</span><span class="marquee-gem">✦</span>
+    <span>Freshly Made Daily</span><span class="marquee-gem">✦</span>
+    <span>Tropical Flavours</span><span class="marquee-gem">✦</span>
+    <span>4.6 ★ Google Rating</span><span class="marquee-gem">✦</span>
+    <span>Handcrafted Perfection</span><span class="marquee-gem">✦</span>
+    <span>Local Ingredients</span><span class="marquee-gem">✦</span>
+    <span>Open 18:30 – 23:00</span><span class="marquee-gem">✦</span>
+  </div>
+</div>
+
+<!-- ===== SIGNATURE BURGERS ===== -->
+<section class="signatures section" id="signatures" aria-labelledby="sig-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="eyebrow">The Collection</div>
+      <h2 class="display-title" id="sig-heading">The Maravann' <em>Signatures</em></h2>
+      <p class="body-lead">Every burger is a masterpiece — crafted from premium ingredients sourced locally, inspired by the flavours and soul of the Indian Ocean.</p>
+    </div>
+    <div class="signatures-grid">
+
+      <article class="sig-card reveal d-1">
+        <div class="sig-img">
+          <img src="images/maravan.jpeg" alt="La Belle Demoiselle — truffle burger with caramelised pineapple" loading="lazy" />
+          <span class="sig-badge badge-signature">Signature</span>
+        </div>
+        <div class="sig-body">
+          <h3>La Belle Demoiselle</h3>
+          <p>Her sight will mesmerise you and her taste will dance on your tastebuds. Truffle beef patty, caramelised pineapple, sun-dried tomato, topped with a brochette of blueberry and raspberry.</p>
+        </div>
+        <div class="sig-footer">
+          <span class="sig-price">Rs 485</span>
+          <a href="#reservation" class="btn-sm" aria-label="Order La Belle Demoiselle">Order Now</a>
+        </div>
+      </article>
+
+      <article class="sig-card reveal d-2">
+        <div class="sig-img">
+          <img src="images/sofe gal.png" alt="Sofe Ravanne — double grilled chicken with honey caramelised pineapple" loading="lazy" />
+          <span class="sig-badge badge-bestseller">Best Seller</span>
+        </div>
+        <div class="sig-body">
+          <h3>Sofe Ravanne</h3>
+          <p>Maravann's most-loved creation. Double grilled chicken, melted cheese, honey caramelised onions &amp; pineapple, crowned with a free-range egg. Pure island obsession.</p>
+        </div>
+        <div class="sig-footer">
+          <span class="sig-price">Rs 545</span>
+          <a href="#reservation" class="btn-sm" aria-label="Order Sofe Ravanne">Order Now</a>
+        </div>
+      </article>
+
+      <article class="sig-card reveal d-3">
+        <div class="sig-img">
+          <img src="images/pima.png" alt="Pima Kari — Mauritian spiced beef burger" loading="lazy" />
+          <span class="sig-badge badge-spicy">🔥 Spicy</span>
+        </div>
+        <div class="sig-body">
+          <h3>Pima Kari</h3>
+          <p>A tender Maravann beef patty, melted cheese, caramelised onions, and a ferocious blend of local pima kari chili and Thai chili. Beautiful heat. Will leave you in tears — the good kind.</p>
+        </div>
+        <div class="sig-footer">
+          <span class="sig-price">Rs 520</span>
+          <a href="#reservation" class="btn-sm" aria-label="Order Pima Kari">Order Now</a>
+        </div>
+      </article>
+
+      <article class="sig-card reveal d-4">
+        <div class="sig-img">
+          <img src="images/pieter.png" alt="Pieter Both — double beef burger for big appetites" loading="lazy" />
+          <span class="sig-badge badge-big">Big Back</span>
+        </div>
+        <div class="sig-body">
+          <h3>Pieter Both</h3>
+          <p>For the serious eaters. Double cheese Maravann beef, honey caramelised onions, crowned with an egg. Named after the highest peak of Mauritius — equally towering.</p>
+        </div>
+        <div class="sig-footer">
+          <span class="sig-price">Rs 495</span>
+          <a href="#reservation" class="btn-sm" aria-label="Order Pieter Both">Order Now</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== FULL MENU ===== -->
+<section class="menu-section section" id="menu" aria-labelledby="menu-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="eyebrow">Full Menu</div>
+      <h2 class="display-title" id="menu-heading">Every <em>Bite</em> Counts</h2>
+    </div>
+    <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+      <button class="menu-tab active" data-cat="all"     role="tab" aria-selected="true">All</button>
+      <button class="menu-tab"        data-cat="beef"    role="tab" aria-selected="false">Beef</button>
+      <button class="menu-tab"        data-cat="chicken" role="tab" aria-selected="false">Chicken</button>
+      <button class="menu-tab"        data-cat="sides"   role="tab" aria-selected="false">Sides</button>
+      <button class="menu-tab"        data-cat="drinks"  role="tab" aria-selected="false">Drinks</button>
+      <button class="menu-tab"        data-cat="desserts"role="tab" aria-selected="false">Desserts</button>
+    </div>
+    <div class="menu-grid" id="menuGrid" role="tabpanel">
+
+      <article class="menu-card reveal" data-cat="chicken">
+        <div class="menu-card-img">
+          <img src="images/sofe gal.png" alt="Sofe Ravanne chicken burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Sofe Ravanne</h4>
+          <p>Double grilled chicken, caramelised pineapple, honey onions, egg. Maravann's legendary best-seller.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-1" data-cat="chicken">
+        <div class="menu-card-img">
+          <img src="images/kar.png" alt="Kraz Lor Ross chicken burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Kraz Lor Ross</h4>
+          <p>Childhood memories in a bun — masala mayo, mango salsa, and grandma's secret spice blend.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-2" data-cat="chicken">
+        <div class="menu-card-img">
+          <img src="images/obession.png" alt="Obsession double chicken burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Obsession</h4>
+          <p>Double chicken, hashbrown, salsa, caramelised pineapple, cheese. The burger that keeps you coming back.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-3" data-cat="chicken">
+        <div class="menu-card-img">
+          <img src="images/chamarel.png" alt="Le Chamarel classic chicken burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Le Chamarel</h4>
+          <p>Classic double grilled chicken, double cheese on each layer, caramelised onions, toasted brioche bun.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/la belle.png" alt="La Belle Demoiselle truffle beef burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>La Belle Demoiselle</h4>
+          <p>Truffle beef, caramelised pineapple, sun-dried tomato, blueberry &amp; raspberry brochette. Extraordinary.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-1" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/both.png" alt="Pieter Both double beef burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Pieter Both</h4>
+          <p>Double Maravann beef, double cheese, honey caramelised onions, egg. The island's mightiest burger.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-2" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/pima.png" alt="Pima Kari spicy beef burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Pima Kari</h4>
+          <p>Beef patty, melted cheese, caramelised onions, local pima kari &amp; Thai chili. Fiercely good.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-3" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/lemaconde.png" alt="Le Maconde slow-cooked beef burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Le Maconde</h4>
+          <p>Tender beef, melted cheddars, honey caramelised onions, slow-cooked with obsessive care. Pure bliss.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-4" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/broken heart.webp" alt="The Broken Heart beef burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>The Broken Heart</h4>
+          <p>Love gone wrong never tasted so right. A symphony of flavours that'll have your tastebuds doing the tango.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-5" data-cat="beef">
+        <div class="menu-card-img">
+          <img src="images/vegan.png" alt="Unconventional Vegan burger" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Unconventional Vegan</h4>
+          <p>100% plant-based beetroot &amp; almond patty. So delicious, even meat lovers will be captivated.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 380</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="sides">
+        <div class="menu-card-img">
+          <img src="images/loadedb 2.png" alt="Beef Loaded Fries" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Beef Loaded Fries</h4>
+          <p>Crispy fries piled high with seasoned beef, melted cheese, and house sauce. A side that steals the show.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 195</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-1" data-cat="sides">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=600&q=75&auto=format&fit=crop" alt="French Fries" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>French Fries</h4>
+          <p>Golden, crispy, perfectly seasoned. The essential companion to any Maravann burger.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 165</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-2" data-cat="sides">
+        <div class="menu-card-img">
+          <img src="images/unnamed (6).webp" alt="Chicken Loaded Fries" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Chicken Loaded Fries</h4>
+          <p>Crispy fries loaded with tender grilled chicken, cheese, and Maravann's signature sauce.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 145</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="drinks">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600&q=75&auto=format&fit=crop" alt="Tropical Milkshake" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Tropical Shake</h4>
+          <p>Island fruits blended into a thick, indulgent milkshake. A tropical escape in a glass.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 220</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal d-1" data-cat="drinks">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=75&auto=format&fit=crop" alt="Island Lemonade" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Island Lemonade</h4>
+          <p>Fresh-squeezed citrus with a hint of tropical spice. Refreshing with every sip.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 150</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+      <article class="menu-card reveal" data-cat="desserts">
+        <div class="menu-card-img">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600&q=75&auto=format&fit=crop" alt="Lava Cake dessert" loading="lazy" />
+        </div>
+        <div class="menu-card-body">
+          <h4>Lava Cake</h4>
+          <p>A warm dark chocolate lava cake — the perfect finale to a Maravann evening. Irresistible.</p>
+        </div>
+        <div class="menu-card-foot">
+          <span class="menu-price">Rs 245</span>
+          <a href="#reservation" class="btn-sm">Order</a>
+        </div>
+      </article>
+
+    </div><!-- /menu-grid -->
+  </div>
+</section>
+
+<!-- ===== OUR STORY ===== -->
+<section class="story section" id="story" aria-labelledby="story-heading">
+  <div class="container">
+    <div class="story-layout">
+
+      <div class="story-visual reveal">
+        <div class="story-img-main">
+          <img src="images/unnamed (10).webp" alt="Maravann restaurant interior, Flic en Flac Mauritius" loading="lazy" />
+        </div>
+        <div class="story-float-card" aria-label="5 years of flavour">
+          <span class="float-num">3</span>
+          <span class="float-label">Years of Flavour</span>
+        </div>
+        <div class="story-badge" aria-label="Fresh local ingredients">
+          <span class="story-badge-icon">👨🏽‍🍳</span>
+          <div class="story-badge-text">
+            <strong>Meet The Chef</strong>
+            <span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="story-text reveal d-2">
+        <div class="eyebrow">Our Story</div>
+        <h2 class="display-title" id="story-heading">
+          Born from the<br/><em>Island Spirit</em>
+        </h2>
+        <p class="story-body">
+          Nestled in the heart of <strong>Flic en Flac</strong> on the turquoise shores of Mauritius, Maravann' Burgers was born from a singular passion: to fuse island soul with serious culinary craft. We believe a truly great burger is a symphony — each note tuned with precision and pride.
+        </p>
+        <p class="story-body">
+          From <strong>hand-pressed patties</strong> to house-baked brioche buns, every element is made with intention. Our sauces are crafted from Mauritian spice traditions passed down through generations. Our produce is sourced from local farmers we know by name. Our flavours are unapologetically tropical.
+        </p>
+
+        <div class="story-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">🧑‍🍳</div>
+            <h5>Gourmet Craft</h5>
+            <p>Every burger hand-assembled to order, never rushed.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🌊</div>
+            <h5>Island Inspiration</h5>
+            <p>Flavours drawn from Mauritius's rich culinary heritage.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">🌿</div>
+            <h5>Local Ingredients</h5>
+            <p>Produce sourced daily from trusted Mauritian farms.</p>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">❤️</div>
+            <h5>With Love</h5>
+            <p>Come as a stranger. Leave as a local. Always.</p>
+          </div>
+        </div>
+
+        <a href="#reservation" class="btn btn-flame">Reserve Your Table</a>
+      </div>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="story-stats" style="margin-top: clamp(56px, 8vw, 100px);">
+      <div class="s-stat reveal d-1">
+        <span class="s-stat-num" data-target="245">0</span>
+        <span class="s-stat-label">Google Reviews</span>
+      </div>
+      <div class="s-stat reveal d-2">
+        <span class="s-stat-num" data-target="18">0</span>
+        <span class="s-stat-label">Signature Burgers</span>
+      </div>
+      <div class="s-stat reveal d-3">
+        <span class="s-stat-num" data-target="46" data-decimal="true">0</span>
+        <span class="s-stat-label">Google Rating ★</span>
+      </div>
+      <div class="s-stat reveal d-4">
+        <span class="s-stat-num" data-target="3">0</span>
+        <span class="s-stat-label">Years of Flavour</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery section" id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="eyebrow">Gallery</div>
+      <h2 class="display-title" id="gallery-heading">A Feast for <em>Your Eyes</em></h2>
+    </div>
+    <div class="masonry reveal" id="masonryGrid">
+      <div class="masonry-tile short"><img src="images/mara8.webp" alt="Signature gourmet burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile tall"><img src="images/mara2.png" alt="Maravann hero burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile short"><img src="images/sofe gal.png" alt="Sofe Ravanne chicken burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile tall"><img src="images/la belle.png" alt="La Belle Demoiselle burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile short"><img src="images/pima.png" alt="Pima Kari spicy burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile short"><img src="images/obession.png" alt="Obsession chicken burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile tall"><img src="images/kar.png" alt="Kraz Lor Ross burger" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+      <div class="masonry-tile short"><img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=700&q=80&auto=format&fit=crop" alt="Tropical milkshake" loading="lazy" /><div class="masonry-overlay"><span class="masonry-overlay-label">View</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close lightbox">✕</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">›</button>
+  <img class="lightbox-img" src="" alt="" id="lbImg" />
+</div>
+
+<!-- ===== REVIEWS ===== -->
+<section class="reviews section" id="reviews" aria-labelledby="reviews-heading">
+  <div class="container">
+
+    <div class="reviews-top reveal">
+      <div>
+        <div class="eyebrow" style="margin-bottom:16px;">Guest Reviews</div>
+        <h2 class="display-title" id="reviews-heading">What Our <em>Guests</em> Say</h2>
+      </div>
+      <div class="reviews-score">
+        <div class="score-big" aria-label="Rating: 4.6 out of 5">4.6</div>
+        <div class="score-detail">
+          <div class="score-stars" aria-hidden="true">★★★★★</div>
+          <div class="score-count">245+ verified Google reviews</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-slider-wrap reveal d-2">
+      <div class="reviews-track" id="reviewsTrack">
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">Best burgers in Mauritius. The quality of the meat, the freshness of the ingredients, and the care that goes into every burger is exceptional. Every single time we visit, it's a culinary experience. The team is passionate and it shows. Will definitely be back next week.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">S</div>
+            <div class="reviewer-info">
+              <strong>Sarah M.</strong>
+              <span>Local Guide · 2 weeks ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">We stumbled upon this gem during our holiday and became regulars immediately. The Sofe Ravanne is absolutely phenomenal — perfectly grilled chicken, the caramelised pineapple is genius. The atmosphere is warm and inviting. This is what fine dining burgers should look like.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">A</div>
+            <div class="reviewer-info">
+              <strong>Alexandre D.</strong>
+              <span>Réunion · 1 month ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">As someone who's tried burgers across the world, Maravann' is genuinely outstanding. The attention to detail — from the hand-pressed patties to the house-made sauces — is remarkable. La Belle Demoiselle with the truffle and tropical fruits is a masterpiece. Worth every rupee.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">J</div>
+            <div class="reviewer-info">
+              <strong>James P.</strong>
+              <span>London · 3 weeks ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">The Pima Kari set my taste buds on fire — perfect heat balance, incredible flavours. The staff explained the local spices and ingredients with genuine passion. This is more than a burger restaurant; it's a celebration of Mauritian culture and culinary excellence.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">P</div>
+            <div class="reviewer-info">
+              <strong>Priya N.</strong>
+              <span>Quatre Bornes · 1 week ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">Took my partner here for an anniversary dinner and it was perfect. The care, the flavours, the ambiance — everything was thoughtfully executed. Even the brioche buns are hand-baked. This is the kind of restaurant that reminds you why dining out matters.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">M</div>
+            <div class="reviewer-info">
+              <strong>Marcus T.</strong>
+              <span>Port Louis · 10 days ago</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 stars">★★★★★</div>
+          <div class="review-quote" aria-hidden="true">"</div>
+          <p class="review-body">Hands down the best burger experience I've had. The Pieter Both is insane — massive, flavourful, perfectly balanced. Every component works together. The owners clearly care deeply about their craft. If you're in Mauritius, this is essential.</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar" aria-hidden="true">R</div>
+            <div class="reviewer-info">
+              <strong>Rachel K.</strong>
+              <span>South Africa · 5 days ago</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="reviews-nav">
+      <button class="rv-btn" id="rvPrev" aria-label="Previous reviews">‹</button>
+      <div class="rv-dots" id="rvDots" role="tablist" aria-label="Review pages"></div>
+      <button class="rv-btn" id="rvNext" aria-label="Next reviews">›</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== RESERVATION ===== -->
+<section class="reservation section" id="reservation" aria-labelledby="res-heading">
+  <div class="res-bg" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600&q=80&auto=format&fit=crop" alt="" loading="lazy" />
+    <div class="res-bg-overlay"></div>
+  </div>
+  <div class="container res-layout">
+
+    <div class="res-info-side reveal">
+      <div class="eyebrow">Reservations</div>
+      <h2 class="display-title" id="res-heading">Claim Your <em>Table</em></h2>
+      <p class="body-lead">Reserve your seat at Maravann' and let us take care of everything else. Walk-ins welcome — reservations guaranteed.</p>
+      <div class="res-details">
+        <div class="res-detail">
+          <span class="res-detail-icon">🕐</span>
+          <div>
+            <strong>Opening Hours</strong>
+            <p>Monday – Sunday: 18:30 – 23:00</p>
+          </div>
+        </div>
+        <div class="res-detail">
+          <span class="res-detail-icon">📍</span>
+          <div>
+            <strong>Location</strong>
+            <p>Flic en Flac, Mauritius</p>
+          </div>
+        </div>
+        <div class="res-detail">
+          <span class="res-detail-icon">📞</span>
+          <div>
+            <strong>Call Direct</strong>
+            <p><a href="tel:+23058461041" style="color:inherit">+230 5846 1041</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="service-badges">
+        <span class="service-badge">✓ Delivery Available</span>
+        <span class="service-badge">✓ Pickup Available</span>
+        <span class="service-badge">✓ Dine-In Available</span>
+      </div>
+    </div>
+
+    <div class="res-form-wrap reveal d-2">
+      <p class="form-title">Book Your Experience</p>
+      <form id="reservationForm" novalidate aria-label="Table reservation form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="fname" placeholder="Your first name" required autocomplete="given-name" />
+            <span class="form-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="lname" placeholder="Your last name" required autocomplete="family-name" />
+            <span class="form-error" role="alert"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+            <span class="form-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+230 5XXX XXXX" autocomplete="tel" />
+            <span class="form-error" role="alert"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="res-date">Date</label>
+            <input type="date" id="res-date" name="date" required />
+            <span class="form-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="res-time">Time</label>
+            <select id="res-time" name="time" required>
+              <option value="">Select time</option>
+              <option>18:30</option><option>19:00</option>
+              <option>19:30</option><option>20:00</option>
+              <option>20:30</option><option>21:00</option>
+              <option>21:30</option><option>22:00</option>
+            </select>
+            <span class="form-error" role="alert"></span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="guests">Number of Guests</label>
+          <select id="guests" name="guests" required>
+            <option value="">Select guests</option>
+            <option>1 Guest</option><option>2 Guests</option>
+            <option>3 Guests</option><option>4 Guests</option>
+            <option>5 Guests</option><option>6 Guests</option>
+            <option>7–10 Guests</option><option>10+ Guests</option>
+          </select>
+          <span class="form-error" role="alert"></span>
+        </div>
+        <div class="form-group">
+          <label for="notes">Special Requests</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Allergies, special occasions, seating preferences…" aria-label="Special requests"></textarea>
+        </div>
+        <button type="submit" class="btn btn-flame full-w" id="submitBtn">
+          <span id="submitLabel">Confirm Reservation</span>
+        </button>
+        <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+          ✓ Reservation sent to WhatsApp! We'll confirm your booking shortly.
+        </div>
+        <a href="https://wa.me/23058461041?text=Hello%20Maravann%27!%20I%27d%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener" class="wa-strip" aria-label="Order via WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#4ade80"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Prefer to order via <strong>WhatsApp</strong>? Tap here →
+        </a>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact section" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="eyebrow">Find Us</div>
+      <h2 class="display-title" id="contact-heading">Come <em>Visit Us</em></h2>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-cards reveal">
+        <a href="tel:+23058461041" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">📞</span>
+          <div><strong>Call Us</strong><p>+230 5846 1041</p></div>
+        </a>
+        <a href="https://wa.me/23058461041" target="_blank" rel="noopener" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">💬</span>
+          <div><strong>WhatsApp</strong><p>Chat &amp; order directly</p></div>
+        </a>
+        <a href="mailto:hello@maravannburgers.mu" class="contact-card">
+          <span class="contact-icon" aria-hidden="true">✉️</span>
+          <div><strong>Email</strong><p>hello@maravannburgers.mu</p></div>
+        </a>
+        <div class="contact-card">
+          <span class="contact-icon" aria-hidden="true">📍</span>
+          <div><strong>Address</strong><p>Flic en Flac, Mauritius</p></div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon" aria-hidden="true">🕐</span>
+          <div><strong>Hours</strong><p>Mon–Sun · 18:30–23:00</p></div>
+        </div>
+        <div class="contact-card" style="flex-direction:column;align-items:flex-start;gap:14px;">
+          <strong style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--flame);">Follow Our Journey</strong>
+          <div class="social-row">
+            <a href="https://instagram.com/your-handle" data-social="instagram" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://facebook.com/your-handle" data-social="facebook" class="social-btn" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@your-handle" data-social="tiktok" class="social-btn" aria-label="TikTok" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.52V6.75a4.85 4.85 0 01-1.02-.06z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrap reveal d-2">
+        <iframe
+          src="https://www.google.com/maps?q=Maravann+Burgers+Flic+en+Flac+Mauritius&output=embed"
+          title="Maravann Burgers location — Flic en Flac, Mauritius"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" aria-label="Site footer">
+  <div class="footer-main">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo-wrap">
+          <div class="logo-emblem" aria-hidden="true">M</div>
+          <div class="logo-name">
+            <span class="name-main">Maravann'</span>
+            <span class="name-sub">Island Gourmet</span>
+          </div>
+        </div>
+        <p class="footer-brand-statement">"Come as a stranger. Leave as a local. Always."</p>
+        <p class="footer-meta">
+          📍 Flic en Flac, Mauritius<br/>
+          ⭐ <span>4.6</span> · 245+ Google Reviews<br/>
+          <a href="mailto:hello@maravannburgers.mu" id="footerEmail" style="color:var(--text-dim);">hello@maravannburgers.mu</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#signatures">Our Signatures</a></li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Menu</h5>
+        <ul>
+          <li><a href="#menu">Beef Burgers</a></li>
+          <li><a href="#menu">Chicken Burgers</a></li>
+          <li><a href="#menu">Sides</a></li>
+          <li><a href="#menu">Drinks</a></li>
+          <li><a href="#menu">Desserts</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Opening Hours</h5>
+        <div class="footer-hours-row"><span>Monday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Tuesday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Wednesday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Thursday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Friday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Saturday</span><span>18:30 – 23:00</span></div>
+        <div class="footer-hours-row"><span>Sunday</span><span>18:30 – 23:00</span></div>
+      </div>
+
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p class="footer-copy">© <span id="currentYear">2026</span> Maravann' Burgers. Made with ❤️ in Mauritius.</p>
+      <div class="footer-legal">
+        <a href="https://maravannburgers.mu/privacy-policy" data-policy="privacy">Privacy Policy</a>
+        <a href="https://maravannburgers.mu/terms-of-use" data-policy="terms">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING ELEMENTS ===== -->
+<a
+  href="https://wa.me/23058461041?text=Hello%20Maravann%27!%20I%27m%20ready%20to%20place%20an%20order."
+  target="_blank" rel="noopener"
+  class="wa-float"
+  aria-label="Order on WhatsApp"
+>
+  <span class="wa-icon" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </span>
+  <span class="wa-text">Order on WhatsApp</span>
+</a>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+'use strict';
+
+/* ── PAGE LOADER ── */
+const loader = document.getElementById('page-loader');
+window.addEventListener('load', () => {
+  setTimeout(() => loader.classList.add('hidden'), 1000);
+});
+
+/* ── NAVBAR ── */
+const navbar    = document.getElementById('navbar');
+const hamburger = document.getElementById('hamburger');
+const navLinks  = document.getElementById('navLinks');
+const backToTop = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+  const scrolled = window.scrollY > 50;
+  navbar.classList.toggle('scrolled', scrolled);
+  backToTop.classList.toggle('visible', window.scrollY > 500);
+}, { passive: true });
+
+hamburger.addEventListener('click', () => {
+  const open = hamburger.classList.toggle('open');
+  navLinks.classList.toggle('open', open);
+  hamburger.setAttribute('aria-expanded', open.toString());
+});
+
+navLinks.querySelectorAll('.nav-link, .nav-reserve').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    navLinks.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+  });
+});
+
+/* Active nav link spy */
+const sections = document.querySelectorAll('section[id]');
+const navItems = document.querySelectorAll('.nav-link');
+
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navItems.forEach(n => n.classList.remove('active'));
+      const active = document.querySelector(`.nav-link[href="#${e.target.id}"]`);
+      if (active) active.classList.add('active');
+    }
+  });
+}, { threshold: 0.35, rootMargin: '-10% 0px -60% 0px' });
+
+sections.forEach(s => spy.observe(s));
+
+/* ── SCROLL REVEAL ── */
+const revealEls = document.querySelectorAll('.reveal, .reveal-fade');
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      revObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -48px 0px' });
+revealEls.forEach(el => revObs.observe(el));
+
+/* ── ANIMATED COUNTERS ── */
+const statEls = document.querySelectorAll('.s-stat-num');
+const countObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el      = e.target;
+    const target  = +el.dataset.target;
+    const isFloat = el.dataset.decimal === 'true';
+    const dur     = 1800;
+    const fps     = 60;
+    const steps   = dur / (1000 / fps);
+    const inc     = target / steps;
+    let cur       = 0;
+    const tick = () => {
+      cur = Math.min(cur + inc, target);
+      el.textContent = isFloat ? (cur / 10).toFixed(1) : Math.floor(cur);
+      if (cur < target) requestAnimationFrame(tick);
+      else el.textContent = isFloat ? (target / 10).toFixed(1) : target;
+    };
+    requestAnimationFrame(tick);
+    countObs.unobserve(el);
+  });
+}, { threshold: 0.5 });
+statEls.forEach(el => countObs.observe(el));
+
+/* ── MENU TABS ── */
+const menuTabs  = document.querySelectorAll('.menu-tab');
+const menuCards = document.querySelectorAll('.menu-card');
+
+menuTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    menuTabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+    tab.classList.add('active');
+    tab.setAttribute('aria-selected', 'true');
+    const cat = tab.dataset.cat;
+    menuCards.forEach(card => {
+      const match = cat === 'all' || card.dataset.cat === cat;
+      card.style.transition = 'opacity 0.32s, transform 0.32s';
+      if (match) {
+        card.classList.remove('hidden');
+        requestAnimationFrame(() => { card.style.opacity = '1'; card.style.transform = 'none'; });
+      } else {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(12px) scale(0.96)';
+        setTimeout(() => card.classList.add('hidden'), 320);
+      }
+    });
+  });
+});
+
+/* Set first tab active on load */
+document.querySelector('.menu-tab[data-cat="all"]').click();
+
+/* ── LIGHTBOX ── */
+const lightbox   = document.getElementById('lightbox');
+const lbImg      = document.getElementById('lbImg');
+const lbClose    = document.getElementById('lbClose');
+const lbPrev     = document.getElementById('lbPrev');
+const lbNext     = document.getElementById('lbNext');
+const tiles      = [...document.querySelectorAll('.masonry-tile')];
+let lbIdx        = 0;
+
+function openLb(idx) {
+  lbIdx = idx;
+  lbImg.src = tiles[idx].querySelector('img').src;
+  lbImg.alt = tiles[idx].querySelector('img').alt;
+  lightbox.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeLb() {
+  lightbox.classList.remove('open');
+  document.body.style.overflow = '';
+}
+function shiftLb(dir) {
+  lbIdx = (lbIdx + dir + tiles.length) % tiles.length;
+  lbImg.style.opacity = '0';
+  setTimeout(() => {
+    lbImg.src = tiles[lbIdx].querySelector('img').src;
+    lbImg.alt = tiles[lbIdx].querySelector('img').alt;
+    lbImg.style.opacity = '1';
+  }, 180);
+}
+lbImg.style.transition = 'opacity 0.18s';
+
+tiles.forEach((t, i) => t.addEventListener('click', () => openLb(i)));
+lbClose.addEventListener('click', closeLb);
+lbPrev.addEventListener('click', () => shiftLb(-1));
+lbNext.addEventListener('click', () => shiftLb(1));
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLb(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape')     closeLb();
+  if (e.key === 'ArrowLeft')  shiftLb(-1);
+  if (e.key === 'ArrowRight') shiftLb(1);
+});
+
+/* ── REVIEWS SLIDER ── */
+const rTrack  = document.getElementById('reviewsTrack');
+const rCards  = [...rTrack.querySelectorAll('.review-card')];
+const rDots   = document.getElementById('rvDots');
+const rPrev   = document.getElementById('rvPrev');
+const rNext   = document.getElementById('rvNext');
+let rIdx      = 0;
+let rAuto;
+
+function getVis() {
+  return window.innerWidth < 640 ? 1 : window.innerWidth < 1024 ? 2 : 3;
+}
+
+function buildDots() {
+  rDots.innerHTML = '';
+  const total = Math.ceil(rCards.length / getVis());
+  for (let i = 0; i < total; i++) {
+    const d = document.createElement('button');
+    d.className = 'rv-dot' + (i === rIdx ? ' active' : '');
+    d.setAttribute('role', 'tab');
+    d.setAttribute('aria-label', `Review page ${i + 1}`);
+    d.addEventListener('click', () => { resetAuto(); goTo(i); });
+    rDots.appendChild(d);
+  }
+}
+
+function goTo(idx) {
+  const vis   = getVis();
+  const total = Math.ceil(rCards.length / vis);
+  rIdx        = Math.max(0, Math.min(idx, total - 1));
+  const cw    = rCards[0].getBoundingClientRect().width;
+  const gap   = 22;
+  rTrack.style.transform = `translateX(-${rIdx * vis * (cw + gap)}px)`;
+  rDots.querySelectorAll('.rv-dot').forEach((d, i) => d.classList.toggle('active', i === rIdx));
+}
+
+function resetAuto() {
+  clearInterval(rAuto);
+  rAuto = setInterval(() => {
+    const total = Math.ceil(rCards.length / getVis());
+    goTo(rIdx < total - 1 ? rIdx + 1 : 0);
+  }, 5500);
+}
+
+rPrev.addEventListener('click', () => { resetAuto(); goTo(rIdx - 1); });
+rNext.addEventListener('click', () => { resetAuto(); const t = Math.ceil(rCards.length / getVis()); goTo(rIdx < t - 1 ? rIdx + 1 : 0); });
+
+window.addEventListener('resize', () => { rIdx = 0; buildDots(); goTo(0); });
+
+/* Touch swipe on reviews */
+let touchX = 0;
+rTrack.addEventListener('touchstart', e => { touchX = e.touches[0].clientX; }, { passive: true });
+rTrack.addEventListener('touchend', e => {
+  const diff = touchX - e.changedTouches[0].clientX;
+  if (Math.abs(diff) > 48) { resetAuto(); diff > 0 ? rNext.click() : rPrev.click(); }
+});
+
+buildDots();
+resetAuto();
+
+/* ── RESERVATION FORM ── */
+const form        = document.getElementById('reservationForm');
+const submitBtn   = document.getElementById('submitBtn');
+const submitLabel = document.getElementById('submitLabel');
+const formSuccess = document.getElementById('formSuccess');
+
+const dateInput = document.getElementById('res-date');
+if (dateInput) dateInput.min = new Date().toISOString().split('T')[0];
+
+function validateField(f) {
+  const group = f.closest('.form-group');
+  const err   = group.querySelector('.form-error');
+  let msg     = '';
+  if (f.required && !f.value.trim())
+    msg = 'This field is required.';
+  else if (f.type === 'email' && f.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value))
+    msg = 'Please enter a valid email.';
+  else if (f.type === 'date' && f.value) {
+    const d = new Date(f.value), t = new Date(); t.setHours(0,0,0,0);
+    if (d < t) msg = 'Please choose a future date.';
+  }
+  f.classList.toggle('error', !!msg);
+  if (err) err.textContent = msg;
+  return !msg;
+}
+
+form.querySelectorAll('input, select, textarea').forEach(f => {
+  f.addEventListener('blur', () => validateField(f));
+  f.addEventListener('input', () => { if (f.classList.contains('error')) validateField(f); });
+});
+
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const fields   = [...form.querySelectorAll('input[required], select[required]')];
+  const allValid = fields.every(f => validateField(f));
+  if (!allValid) return;
+
+  submitBtn.disabled = true;
+  submitLabel.textContent = 'Redirecting to WhatsApp…';
+
+  // Build reservation message
+  const fname = document.getElementById('fname').value;
+  const lname = document.getElementById('lname').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  const date  = document.getElementById('res-date').value;
+  const time  = document.getElementById('res-time').value;
+  const guests = document.getElementById('guests').value;
+  const notes = document.getElementById('notes').value;
+
+  const message = `*Reservation Request*
+Name: ${fname} ${lname}
+Email: ${email}
+Phone: ${phone}
+Date: ${date}
+Time: ${time}
+Guests: ${guests}
+${notes ? `Special Requests: ${notes}` : ''}`;
+
+  const whatsappUrl = `https://wa.me/263775404074?text=${encodeURIComponent(message)}`;
+  
+  setTimeout(() => {
+    submitBtn.style.display = 'none';
+    formSuccess.classList.add('show');
+    form.reset();
+    window.open(whatsappUrl, '_blank');
+    setTimeout(() => {
+      formSuccess.classList.remove('show');
+      submitBtn.style.display = '';
+      submitBtn.disabled = false;
+      submitLabel.textContent = 'Confirm Reservation';
+    }, 7000);
+  }, 800);
+});
+
+/* ── BACK TO TOP ── */
+backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+/* ── SMOOTH ANCHOR SCROLL ── */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (!target) return;
+    e.preventDefault();
+    const navH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 76;
+    window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY - navH, behavior: 'smooth' });
+  });
+});
+
+/* ── HERO PARALLAX ── */
+const heroImgEl = document.getElementById('heroImg');
+if (heroImgEl && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y < window.innerHeight)
+      heroImgEl.style.transform = `scale(1) translateY(${y * 0.14}px)`;
+  }, { passive: true });
+}
+
+/* ── CURSOR GLOW on sig cards (desktop) ── */
+if (window.matchMedia('(hover: hover)').matches) {
+  document.querySelectorAll('.sig-card').forEach(card => {
+    card.addEventListener('mousemove', e => {
+      const r = card.getBoundingClientRect();
+      const x = ((e.clientX - r.left) / r.width  * 100).toFixed(1);
+      const y = ((e.clientY - r.top)  / r.height * 100).toFixed(1);
+      card.style.background = `radial-gradient(circle at ${x}% ${y}%, rgba(255,123,0,0.06) 0%, var(--surface) 65%)`;
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.background = '';
+    });
+  });
+}
+
+/* ── CONFIGURABLE LINKS & DYNAMIC CONTENT ── */
+const siteConfig = {
+  social: {
+    instagram: 'https://instagram.com/maravannburgers',
+    facebook:  'https://facebook.com/maravannburgers',
+    tiktok:    'https://www.tiktok.com/@maravannburgers'
+  },
+  contact: {
+    phone: '+23058461041',
+    email: 'hello@maravannburgers.mu',
+    whatsapp: '263775404074',
+    mapQuery: 'Maravann Burgers Flic en Flac Mauritius'
+  },
+  policy: {
+    privacy: 'https://maravannburgers.mu/privacy-policy',
+    terms: 'https://maravannburgers.mu/terms-of-use'
+  },
+  currentYear: new Date().getFullYear()
+};
+
+const socialLinks = document.querySelectorAll('[data-social]');
+socialLinks.forEach(link => {
+  const key = link.dataset.social;
+  if (siteConfig.social[key]) {
+    link.href = siteConfig.social[key];
+  }
+});
+
+const policyLinks = document.querySelectorAll('[data-policy]');
+policyLinks.forEach(link => {
+  const key = link.dataset.policy;
+  if (siteConfig.policy[key]) {
+    link.href = siteConfig.policy[key];
+  }
+});
+
+const emailLink = document.getElementById('footerEmail');
+if (emailLink) {
+  emailLink.href = `mailto:${siteConfig.contact.email}`;
+  emailLink.textContent = siteConfig.contact.email;
+}
+
+const currentYearEl = document.getElementById('currentYear');
+if (currentYearEl) currentYearEl.textContent = siteConfig.currentYear;
+
+const mapFrame = document.querySelector('.map-wrap iframe');
+if (mapFrame) {
+  mapFrame.src = `https://www.google.com/maps?q=${encodeURIComponent(siteConfig.contact.mapQuery)}&output=embed`;
+}
+
+const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
+phoneLinks.forEach(link => {
+  link.href = `tel:${siteConfig.contact.phone}`;
+});
+
+const waLinks = document.querySelectorAll('a[href*="wa.me"]');
+waLinks.forEach(link => {
+  const reservationText = "Hello Maravann'! I'd like to make a reservation.";
+  const orderText = "Hello Maravann'! I'm ready to place an order.";
+  const text = link.classList.contains('wa-strip') ? reservationText : orderText;
+  link.href = `https://wa.me/${siteConfig.contact.whatsapp}?text=${encodeURIComponent(text)}`;
+});
+
+</script>
+</body>
+</html>
